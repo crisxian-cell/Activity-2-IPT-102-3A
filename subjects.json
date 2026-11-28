@@ -1,0 +1,47 @@
+[
+    {
+        "code": "IT101",
+        "title": "Introduction to Computing",
+        "units": 3,
+        "schedule": {
+            "day": "Monday",
+            "time": "8:00 AM - 10:00 AM"
+        }
+    },
+    {
+        "code": "IT102",
+        "title": "Programming 1",
+        "units": 3,
+        "schedule": {
+            "day": "Tuesday",
+            "time": "10:00 AM - 12:00 PM"
+        }
+    },
+    {
+        "code": "IT103",
+        "title": "Database Management",
+        "units": 3,
+        "schedule": {
+            "day": "Wednesday",
+            "time": "1:00 PM - 3:00 PM"
+        }
+    },
+    {
+        "code": "IT104",
+        "title": "Web Development",
+        "units": 2,
+        "schedule": {
+            "day": "Thursday",
+            "time": "8:00 AM - 10:00 AM"
+        }
+    },
+    {
+        "code": "GE101",
+        "title": "Purposive Communication",
+        "units": 3,
+        "schedule": {
+            "day": "Friday",
+            "time": "9:00 AM - 11:00 AM"
+        }
+    }
+]
